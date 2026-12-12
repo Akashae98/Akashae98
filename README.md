@@ -2,9 +2,9 @@
 
 # Hi, I'm Carol! 👋
 
-*Philosophy → Code*
+*Philosophy → Code → Agents*
 
-**Software Developer & AI Engineer**
+**AI Engineer at [Mappa](https://footprintmappa.com)** · building AI products for environmental data
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=flat&logo=vercel&logoColor=white)](https://prototipo-portfolio-rho.vercel.app/es)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/carolina-vilar-rodenas-)
@@ -14,84 +14,54 @@
 
 ---
 
-## 👩‍💻 About Me
+## 👩‍💻 What I do
 
-Philosophy graduate turned developer.
+Philosophy graduate turned engineer. I studied how to reason precisely;
+now I use it to specify work so that AI agents can do it reliably.
 
-Passionate about clean code, software architecture, design patterns, and continuous learning.
+At **Mappa** (most of my work lives in private repos):
 
-Currently working professionally as a web developer, combining Next.js and Nest.js.
+- 🗂️ **Data ingestion** — AI ingestion of invoices, documents and spreadsheets,
+  with human review so every emission figure stays traceable to its source.
+- 🤖 **Agentic engineering** — multi-agent workflows across repositories:
+  spec → implement → test → adversarial review, with humans gating merges and releases.
+- 🧠 **Knowledge as code** — decision records, contracts and learnings that agents
+  read before they act, plus skills, hooks and guardrails that enforce them.
+- 🚀 **Full stack in production** — Next.js · NestJS · Prisma · PostgreSQL on Scaleway & Vercel.
 
----
+## How I work with AI
 
-## 🎯 Current Focus
+- Agents get a spec, a branch and a worktree, never a vague prompt.
+- One decision, one owner: the backend decides, the UI shows.
+- An agent's summary is a claim: verify in the app and the data before trusting it.
+- Independent review by a fresh agent that only sees the requirements and the diff.
 
- 
-* Working professionally with **Next.js** and **React** in a production environment
-* Building backend applications with Spring Boot
-* Improving Angular skills
-* Learning Docker and deployment workflows
-* Developing a full-stack Exoplanet Exploration Platform with Spring Boot, PostgreSQL, and Angular
+## 🛠️ Stack
 
----
+**AI** · ![Claude](https://img.shields.io/badge/Claude_Code-D97757?style=flat&logo=anthropic&logoColor=white) 
+![MCP](https://img.shields.io/badge/MCP-000000?style=flat) 
+![OpenAI Codex](https://img.shields.io/badge/OpenAI_Codex-412991?style=flat&logo=openai&logoColor=white)
 
-## 🛠️ Tech Stack
+**Frontend** · ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white) 
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white) 
+![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB) ![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat&logo=angular&logoColor=white)
 
-**Backend & DB** &nbsp;·&nbsp;
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat&logo=springboot&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
+**Backend & data** · ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat&logo=nestjs&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat&logo=prisma&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat&logo=springboot&logoColor=white)
 
-**Frontend** &nbsp;·&nbsp;
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat&logo=angular&logoColor=white)
+**Infra** · ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat&logo=vercel&logoColor=white) ![Scaleway](https://img.shields.io/badge/Scaleway-4F0599?style=flat&logo=scaleway&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
 
-**Tools** &nbsp;·&nbsp;
-![Git](https://img.shields.io/badge/Git-F05033?style=flat&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
+## Featured projects
 
-**AI-Assisted Development** &nbsp;·&nbsp;
-![Claude](https://img.shields.io/badge/Claude-D97757?style=flat&logo=anthropic&logoColor=white)
-![OpenAI Codex](https://img.shields.io/badge/OpenAI_Codex-412991?style=flat-square&logo=openai&logoColor=white)
+### 🌱 [Carbon Report Builder](https://github.com/Akashae98/carbon-report-builder) · [live demo](https://carbon-report-builder.vercel.app)
+Turns a product carbon footprint (PCF) CSV into a branded, validated PDF report.
+`Next.js` · `TypeScript` · `Data validation` · `PDF export`
 
----
-
-## 🌟 Featured Projects
-
-### 🐠 [Interactive Aquarium Simulator](https://github.com/Akashae98/pecera)
-
-Aquarium simulation built with JavaFX exploring OOP architecture, design patterns, and integration with a Quantum Random Number Generator API.
-
-`Java` · `JavaFX` · `Design Patterns` · `OOP` · `QRNG API`
-
----
+### 🐠 [Interactive Aquarium Simulator](https://github.com/Akashae98/JavaFX-Fish-Simulation)
+JavaFX simulation exploring OOP architecture, design patterns and a Quantum Random Number Generator API.
+`Java` · `JavaFX` · `Design patterns`
 
 ### 🔗 [DevConnect — Frontend](https://github.com/jesusdev98/DevConnect-Frontend)
-
-Social network for developers built with Angular and Laravel.
-
-Features include authentication, posts, comments, likes, follows, and customizable profiles.
-
-`Angular` · `TypeScript` · `RxJS` · `SCSS` · `Laravel` · `Cypress` · `Collaborative`
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-| GitHub Stats                                                                                                                                    | Top Languages                                                                                                                                              |
-| ----------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| ![Stats](https://github-readme-stats-sigma-five.vercel.app/api?username=Akashae98\&show_icons=true\&theme=tokyo-night\&hide_border=true) | ![Top Languages](https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=Akashae98\&layout=compact\&theme=tokyo-night\&hide_border=true) |
-
-</div>
+Collaborative social network for developers. `Angular` · `RxJS` · `Laravel` · `Cypress`
 
 ---
 
